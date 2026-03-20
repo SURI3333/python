@@ -1,0 +1,849 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stackly Info Tech — Innovating Tomorrow's Technology</title>
+    <meta name="description"
+        content="Stackly Info Tech is a leading technology company delivering world-class solutions in UI/UX, Full Stack, Java, Python, Cloud, AI/ML, and more.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Animated Background Particles -->
+    <canvas id="particles-canvas"></canvas>
+
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="loader">
+            <div class="loader-ring"></div>
+            <div class="loader-ring"></div>
+            <div class="loader-ring"></div>
+            <span class="loader-text">Stackly</span>
+        </div>
+    </div>
+
+    <!-- Custom Cursor -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <!-- Navigation -->
+    <nav id="navbar" class="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <div class="logo-icon">
+                    <span>S</span>
+                </div>
+                <div class="logo-text">
+                    <span class="logo-name">Stackly</span>
+                    <span class="logo-sub">INFO TECH</span>
+                </div>
+            </a>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#domains" class="nav-link">Domains</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#team" class="nav-link">Team</a></li>
+                <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <a href="#contact" class="nav-cta">Get Started</a>
+            <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-bg-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+        </div>
+        <div class="hero-container">
+            <div class="hero-badge animate-on-scroll">
+                <span class="badge-dot"></span>
+                <span>Leading Technology Solutions Provider</span>
+            </div>
+            <h1 class="hero-title animate-on-scroll">
+                <span class="title-line">We Build</span>
+                <span class="title-line gradient-text" id="typed-text"></span>
+                <span class="title-line">For The Future</span>
+            </h1>
+            <p class="hero-description animate-on-scroll">
+                Stackly Info Tech delivers cutting-edge technology solutions across UI/UX Design,
+                Full-Stack Development, AI & Machine Learning, Cloud Computing, and more — transforming
+                ideas into powerful digital experiences.
+            </p>
+            <div class="hero-actions animate-on-scroll">
+                <a href="#projects" class="btn btn-primary">
+                    <span>Explore Our Work</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M5 12h14M12 5l7 7-7 7" />
+                    </svg>
+                </a>
+                <a href="#services" class="btn btn-secondary">
+                    <span>Our Services</span>
+                </a>
+            </div>
+            <div class="hero-stats animate-on-scroll">
+                <div class="stat">
+                    <span class="stat-number" data-count="150">0</span><span class="stat-plus">+</span>
+                    <span class="stat-label">Projects Delivered</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-number" data-count="50">0</span><span class="stat-plus">+</span>
+                    <span class="stat-label">Happy Clients</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-number" data-count="25">0</span><span class="stat-plus">+</span>
+                    <span class="stat-label">Team Members</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-number" data-count="8">0</span><span class="stat-plus">+</span>
+                    <span class="stat-label">Years Experience</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll-indicator">
+            <div class="scroll-mouse">
+                <div class="scroll-wheel"></div>
+            </div>
+            <span>Scroll Down</span>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about section">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-tag">Who We Are</span>
+                <h2 class="section-title">Empowering Businesses Through <span class="gradient-text">Innovation</span>
+                </h2>
+                <p class="section-subtitle">We are a full-service technology company committed to delivering world-class
+                    digital solutions.</p>
+            </div>
+            <div class="about-grid">
+                <div class="about-content animate-on-scroll">
+                    <div class="about-card glass-card">
+                        <div class="about-icon">🚀</div>
+                        <h3>Our Mission</h3>
+                        <p>To empower organizations with innovative technology solutions that drive growth, efficiency,
+                            and digital transformation across every industry vertical.</p>
+                    </div>
+                    <div class="about-card glass-card">
+                        <div class="about-icon">🎯</div>
+                        <h3>Our Vision</h3>
+                        <p>To be the most trusted technology partner globally, pioneering solutions that shape the
+                            future of digital innovation and set new industry standards.</p>
+                    </div>
+                    <div class="about-card glass-card">
+                        <div class="about-icon">💡</div>
+                        <h3>Our Values</h3>
+                        <p>Innovation, integrity, excellence, and client success drive everything we do. We believe in
+                            transparent communication and delivering beyond expectations.</p>
+                    </div>
+                </div>
+                <div class="about-visual animate-on-scroll">
+                    <div class="about-image-wrapper">
+                        <div class="floating-badge badge-1 glass-card">
+                            <span class="fb-icon">⚡</span>
+                            <div>
+                                <strong>Fast Delivery</strong>
+                                <small>On-time, every time</small>
+                            </div>
+                        </div>
+                        <div class="floating-badge badge-2 glass-card">
+                            <span class="fb-icon">🏆</span>
+                            <div>
+                                <strong>Award Winning</strong>
+                                <small>Recognized excellence</small>
+                            </div>
+                        </div>
+                        <div class="about-sphere">
+                            <div class="sphere-ring ring-1"></div>
+                            <div class="sphere-ring ring-2"></div>
+                            <div class="sphere-ring ring-3"></div>
+                            <div class="sphere-core">S</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services section">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-tag">What We Do</span>
+                <h2 class="section-title">Our <span class="gradient-text">Services</span></h2>
+                <p class="section-subtitle">End-to-end technology services tailored to accelerate your digital journey.
+                </p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card glass-card animate-on-scroll" data-tilt>
+                    <div class="service-icon-wrap">
+                        <div class="service-icon">🎨</div>
+                    </div>
+                    <h3>UI/UX Design</h3>
+                    <p>Beautiful, intuitive interfaces that captivate users. We craft pixel-perfect designs with
+                        seamless user experiences using Figma, Adobe XD, and modern prototyping tools.</p>
+                    <div class="service-tech">
+                        <span>Figma</span><span>Adobe XD</span><span>Sketch</span><span>Prototyping</span>
+                    </div>
+                    <a href="#contact" class="service-link">Learn More →</a>
+                </div>
+                <div class="service-card glass-card animate-on-scroll" data-tilt>
+                    <div class="service-icon-wrap">
+                        <div class="service-icon">💻</div>
+                    </div>
+                    <h3>Full Stack Development</h3>
+                    <p>Complete web applications from frontend to backend. We build scalable, high-performance systems
+                        using React, Angular, Node.js, and modern microservices architecture.</p>
+                    <div class="service-tech">
+                        <span>React</span><span>Node.js</span><span>Angular</span><span>MongoDB</span>
+                    </div>
+                    <a href="#contact" class="service-link">Learn More →</a>
+                </div>
+                <div class="service-card glass-card animate-on-scroll" data-tilt>
+                    <div class="service-icon-wrap">
+                        <div class="service-icon">☕</div>
+                    </div>
+                    <h3>Java Development</h3>
+                    <p>Enterprise-grade Java applications with Spring Boot, Hibernate, and cloud-native microservices.
+                        Robust, secure, and built for massive scale.</p>
+                    <div class="service-tech">
+                        <span>Java</span><span>Spring Boot</span><span>Hibernate</span><span>Microservices</span>
+                    </div>
+                    <a href="#contact" class="service-link">Learn More →</a>
+                </div>
+                <div class="service-card glass-card animate-on-scroll" data-tilt>
+                    <div class="service-icon-wrap">
+                        <div class="service-icon">🐍</div>
+                    </div>
+                    <h3>Python Development</h3>
+                    <p>From Django & Flask web apps to data science pipelines and automation scripts. Python powers our
+                        AI/ML, analytics, and backend solutions.</p>
+                    <div class="service-tech">
+                        <span>Django</span><span>Flask</span><span>FastAPI</span><span>Pandas</span>
+                    </div>
+                    <a href="#contact" class="service-link">Learn More →</a>
+                </div>
+                <div class="service-card glass-card animate-on-scroll" data-tilt>
+                    <div class="service-icon-wrap">
+                        <div class="service-icon">🤖</div>
+                    </div>
+                    <h3>AI & Machine Learning</h3>
+                    <p>Smart solutions powered by artificial intelligence, deep learning, NLP, and computer vision. We
+                        turn your data into actionable intelligence.</p>
+                    <div class="service-tech">
+                        <span>TensorFlow</span><span>PyTorch</span><span>NLP</span><span>Computer Vision</span>
+                    </div>
+                    <a href="#contact" class="service-link">Learn More →</a>
+                </div>
+                <div class="service-card glass-card animate-on-scroll" data-tilt>
+                    <div class="service-icon-wrap">
+                        <div class="service-icon">☁️</div>
+                    </div>
+                    <h3>Cloud & DevOps</h3>
+                    <p>Cloud architecture, CI/CD pipelines, containerization — we build resilient infrastructure on AWS,
+                        Azure, and GCP with zero downtime.</p>
+                    <div class="service-tech">
+                        <span>AWS</span><span>Azure</span><span>Docker</span><span>Kubernetes</span>
+                    </div>
+                    <a href="#contact" class="service-link">Learn More →</a>
+                </div>
+                <div class="service-card glass-card animate-on-scroll" data-tilt>
+                    <div class="service-icon-wrap">
+                        <div class="service-icon">📱</div>
+                    </div>
+                    <h3>Mobile App Development</h3>
+                    <p>Native and cross-platform mobile applications that deliver exceptional user experiences on iOS
+                        and Android with React Native and Flutter.</p>
+                    <div class="service-tech">
+                        <span>React Native</span><span>Flutter</span><span>iOS</span><span>Android</span>
+                    </div>
+                    <a href="#contact" class="service-link">Learn More →</a>
+                </div>
+                <div class="service-card glass-card animate-on-scroll" data-tilt>
+                    <div class="service-icon-wrap">
+                        <div class="service-icon">🔒</div>
+                    </div>
+                    <h3>Cybersecurity</h3>
+                    <p>Comprehensive security audits, penetration testing, and secure software development. We protect
+                        your digital assets with enterprise-level security.</p>
+                    <div class="service-tech">
+                        <span>Pen Testing</span><span>SIEM</span><span>Compliance</span><span>Zero Trust</span>
+                    </div>
+                    <a href="#contact" class="service-link">Learn More →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Domains / Technology Stack Section -->
+    <section id="domains" class="domains section">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-tag">Our Expertise</span>
+                <h2 class="section-title">Technology <span class="gradient-text">Domains</span></h2>
+                <p class="section-subtitle">Deep expertise across the full technology landscape.</p>
+            </div>
+            <div class="domains-showcase">
+                <div class="domain-category animate-on-scroll">
+                    <h3 class="domain-cat-title">Frontend</h3>
+                    <div class="tech-pills">
+                        <div class="tech-pill"><span class="pill-icon">⚛️</span> React.js</div>
+                        <div class="tech-pill"><span class="pill-icon">🅰️</span> Angular</div>
+                        <div class="tech-pill"><span class="pill-icon">💚</span> Vue.js</div>
+                        <div class="tech-pill"><span class="pill-icon">▲</span> Next.js</div>
+                        <div class="tech-pill"><span class="pill-icon">🟦</span> TypeScript</div>
+                        <div class="tech-pill"><span class="pill-icon">🎨</span> Tailwind CSS</div>
+                        <div class="tech-pill"><span class="pill-icon">📱</span> React Native</div>
+                        <div class="tech-pill"><span class="pill-icon">🦋</span> Flutter</div>
+                    </div>
+                </div>
+                <div class="domain-category animate-on-scroll">
+                    <h3 class="domain-cat-title">Backend</h3>
+                    <div class="tech-pills">
+                        <div class="tech-pill"><span class="pill-icon">🟢</span> Node.js</div>
+                        <div class="tech-pill"><span class="pill-icon">🐍</span> Python / Django</div>
+                        <div class="tech-pill"><span class="pill-icon">☕</span> Java / Spring</div>
+                        <div class="tech-pill"><span class="pill-icon">🐘</span> PHP / Laravel</div>
+                        <div class="tech-pill"><span class="pill-icon">💎</span> Ruby on Rails</div>
+                        <div class="tech-pill"><span class="pill-icon">🦀</span> Rust</div>
+                        <div class="tech-pill"><span class="pill-icon">🐹</span> Go</div>
+                        <div class="tech-pill"><span class="pill-icon">⚡</span> FastAPI</div>
+                    </div>
+                </div>
+                <div class="domain-category animate-on-scroll">
+                    <h3 class="domain-cat-title">Data & AI</h3>
+                    <div class="tech-pills">
+                        <div class="tech-pill"><span class="pill-icon">🧠</span> TensorFlow</div>
+                        <div class="tech-pill"><span class="pill-icon">🔥</span> PyTorch</div>
+                        <div class="tech-pill"><span class="pill-icon">📊</span> Data Science</div>
+                        <div class="tech-pill"><span class="pill-icon">🗄️</span> PostgreSQL</div>
+                        <div class="tech-pill"><span class="pill-icon">🍃</span> MongoDB</div>
+                        <div class="tech-pill"><span class="pill-icon">⚡</span> Redis</div>
+                        <div class="tech-pill"><span class="pill-icon">📈</span> Power BI</div>
+                        <div class="tech-pill"><span class="pill-icon">🤖</span> OpenAI / LLMs</div>
+                    </div>
+                </div>
+                <div class="domain-category animate-on-scroll">
+                    <h3 class="domain-cat-title">Cloud & Infrastructure</h3>
+                    <div class="tech-pills">
+                        <div class="tech-pill"><span class="pill-icon">☁️</span> AWS</div>
+                        <div class="tech-pill"><span class="pill-icon">🔷</span> Azure</div>
+                        <div class="tech-pill"><span class="pill-icon">🌐</span> Google Cloud</div>
+                        <div class="tech-pill"><span class="pill-icon">🐳</span> Docker</div>
+                        <div class="tech-pill"><span class="pill-icon">☸️</span> Kubernetes</div>
+                        <div class="tech-pill"><span class="pill-icon">🔄</span> CI/CD</div>
+                        <div class="tech-pill"><span class="pill-icon">📦</span> Terraform</div>
+                        <div class="tech-pill"><span class="pill-icon">🔐</span> Cybersecurity</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects section">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-tag">Our Portfolio</span>
+                <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+                <p class="section-subtitle">Showcasing some of our finest work across industries.</p>
+            </div>
+            <div class="project-filters animate-on-scroll">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="web">Web Apps</button>
+                <button class="filter-btn" data-filter="mobile">Mobile</button>
+                <button class="filter-btn" data-filter="ai">AI/ML</button>
+                <button class="filter-btn" data-filter="cloud">Cloud</button>
+                <button class="filter-btn" data-filter="uiux">UI/UX</button>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card animate-on-scroll" data-category="web">
+                    <div class="project-image" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                        <div class="project-overlay">
+                            <span class="project-tag">Full Stack</span>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>E-Commerce Platform</h3>
+                        <p>A scalable multi-vendor marketplace built with React, Node.js, and MongoDB. Handling 100K+
+                            daily transactions.</p>
+                        <div class="project-tech-stack">
+                            <span>React</span><span>Node.js</span><span>MongoDB</span><span>Stripe</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card animate-on-scroll" data-category="ai">
+                    <div class="project-image" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                        <div class="project-overlay">
+                            <span class="project-tag">AI / ML</span>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Predictive Analytics Engine</h3>
+                        <p>Machine learning pipeline for financial forecasting with 95% accuracy using Python,
+                            TensorFlow, and custom algorithms.</p>
+                        <div class="project-tech-stack">
+                            <span>Python</span><span>TensorFlow</span><span>AWS</span><span>FastAPI</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card animate-on-scroll" data-category="mobile">
+                    <div class="project-image" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                        <div class="project-overlay">
+                            <span class="project-tag">Mobile</span>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>HealthTrack Mobile App</h3>
+                        <p>Cross-platform health monitoring app with real-time vitals tracking, telemedicine, and
+                            AI-powered health insights.</p>
+                        <div class="project-tech-stack">
+                            <span>Flutter</span><span>Firebase</span><span>Python</span><span>ML Kit</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card animate-on-scroll" data-category="cloud">
+                    <div class="project-image" style="background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);">
+                        <div class="project-overlay">
+                            <span class="project-tag">Cloud</span>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Enterprise Cloud Migration</h3>
+                        <p>Migrated legacy systems to AWS with zero downtime. Reduced infrastructure costs by 60% and
+                            improved performance 3x.</p>
+                        <div class="project-tech-stack">
+                            <span>AWS</span><span>Docker</span><span>Kubernetes</span><span>Terraform</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card animate-on-scroll" data-category="uiux">
+                    <div class="project-image" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);">
+                        <div class="project-overlay">
+                            <span class="project-tag">UI/UX</span>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Banking Dashboard Redesign</h3>
+                        <p>Complete UX overhaul of a banking dashboard, increasing user engagement by 40% and reducing
+                            support tickets by 55%.</p>
+                        <div class="project-tech-stack">
+                            <span>Figma</span><span>React</span><span>D3.js</span><span>Material UI</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card animate-on-scroll" data-category="web">
+                    <div class="project-image" style="background: linear-gradient(135deg, #a18cd1 0%, #fbc2eb 100%);">
+                        <div class="project-overlay">
+                            <span class="project-tag">Java</span>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>ERP System</h3>
+                        <p>Enterprise Resource Planning system built with Java Spring Boot handling HR, Finance,
+                            Inventory, and CRM modules.</p>
+                        <div class="project-tech-stack">
+                            <span>Java</span><span>Spring Boot</span><span>PostgreSQL</span><span>Angular</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section id="process" class="process section">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-tag">How We Work</span>
+                <h2 class="section-title">Our <span class="gradient-text">Process</span></h2>
+                <p class="section-subtitle">A proven methodology delivering exceptional results every time.</p>
+            </div>
+            <div class="process-timeline">
+                <div class="process-step animate-on-scroll">
+                    <div class="step-number">01</div>
+                    <div class="step-content glass-card">
+                        <h3>Discovery & Strategy</h3>
+                        <p>We dive deep into your business goals, user needs, and technical landscape to craft a winning
+                            strategy.</p>
+                    </div>
+                </div>
+                <div class="process-step animate-on-scroll">
+                    <div class="step-number">02</div>
+                    <div class="step-content glass-card">
+                        <h3>Design & Prototype</h3>
+                        <p>Our designers create stunning prototypes with pixel-perfect UI and seamless UX flows for your
+                            approval.</p>
+                    </div>
+                </div>
+                <div class="process-step animate-on-scroll">
+                    <div class="step-number">03</div>
+                    <div class="step-content glass-card">
+                        <h3>Development & Testing</h3>
+                        <p>Agile development with continuous integration, automated testing, and code reviews to ensure
+                            quality.</p>
+                    </div>
+                </div>
+                <div class="process-step animate-on-scroll">
+                    <div class="step-number">04</div>
+                    <div class="step-content glass-card">
+                        <h3>Deploy & Support</h3>
+                        <p>Smooth deployment with 24/7 monitoring, maintenance, and dedicated support to keep you
+                            running.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section id="team" class="team section">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-tag">Our People</span>
+                <h2 class="section-title">Meet The <span class="gradient-text">Team</span></h2>
+                <p class="section-subtitle">Talented professionals driving innovation every day.</p>
+            </div>
+            <div class="team-grid">
+                <div class="team-card animate-on-scroll">
+                    <div class="team-avatar" style="background: linear-gradient(135deg, #667eea, #764ba2);">
+                        <span>SK</span>
+                    </div>
+                    <h3>Stackly Kumar</h3>
+                    <p class="team-role">Founder & CEO</p>
+                    <p class="team-bio">Visionary leader with 15+ years in tech, driving company strategy and
+                        innovation.</p>
+                    <div class="team-socials">
+                        <a href="#" aria-label="LinkedIn">in</a>
+                        <a href="#" aria-label="Twitter">𝕏</a>
+                        <a href="#" aria-label="GitHub">GH</a>
+                    </div>
+                </div>
+                <div class="team-card animate-on-scroll">
+                    <div class="team-avatar" style="background: linear-gradient(135deg, #f093fb, #f5576c);">
+                        <span>AP</span>
+                    </div>
+                    <h3>Ananya Patel</h3>
+                    <p class="team-role">CTO</p>
+                    <p class="team-bio">Tech architect with deep expertise in cloud-native systems and scalable
+                        architectures.</p>
+                    <div class="team-socials">
+                        <a href="#" aria-label="LinkedIn">in</a>
+                        <a href="#" aria-label="Twitter">𝕏</a>
+                        <a href="#" aria-label="GitHub">GH</a>
+                    </div>
+                </div>
+                <div class="team-card animate-on-scroll">
+                    <div class="team-avatar" style="background: linear-gradient(135deg, #4facfe, #00f2fe);">
+                        <span>RN</span>
+                    </div>
+                    <h3>Rahul Nair</h3>
+                    <p class="team-role">Lead UI/UX Designer</p>
+                    <p class="team-bio">Creative designer crafting delightful digital experiences and award-winning
+                        interfaces.</p>
+                    <div class="team-socials">
+                        <a href="#" aria-label="LinkedIn">in</a>
+                        <a href="#" aria-label="Twitter">𝕏</a>
+                        <a href="#" aria-label="Dribbble">Dr</a>
+                    </div>
+                </div>
+                <div class="team-card animate-on-scroll">
+                    <div class="team-avatar" style="background: linear-gradient(135deg, #43e97b, #38f9d7);">
+                        <span>PS</span>
+                    </div>
+                    <h3>Priya Sharma</h3>
+                    <p class="team-role">Lead Full-Stack Developer</p>
+                    <p class="team-bio">Full-stack expert specializing in React, Node.js, and cloud-native development.
+                    </p>
+                    <div class="team-socials">
+                        <a href="#" aria-label="LinkedIn">in</a>
+                        <a href="#" aria-label="Twitter">𝕏</a>
+                        <a href="#" aria-label="GitHub">GH</a>
+                    </div>
+                </div>
+                <div class="team-card animate-on-scroll">
+                    <div class="team-avatar" style="background: linear-gradient(135deg, #fa709a, #fee140);">
+                        <span>VR</span>
+                    </div>
+                    <h3>Vikram Reddy</h3>
+                    <p class="team-role">AI/ML Lead</p>
+                    <p class="team-bio">Data scientist building intelligent systems with deep learning and NLP
+                        expertise.</p>
+                    <div class="team-socials">
+                        <a href="#" aria-label="LinkedIn">in</a>
+                        <a href="#" aria-label="Twitter">𝕏</a>
+                        <a href="#" aria-label="GitHub">GH</a>
+                    </div>
+                </div>
+                <div class="team-card animate-on-scroll">
+                    <div class="team-avatar" style="background: linear-gradient(135deg, #a18cd1, #fbc2eb);">
+                        <span>DG</span>
+                    </div>
+                    <h3>Deepa Gupta</h3>
+                    <p class="team-role">DevOps Engineer</p>
+                    <p class="team-bio">Infrastructure specialist ensuring 99.99% uptime with modern DevOps practices.
+                    </p>
+                    <div class="team-socials">
+                        <a href="#" aria-label="LinkedIn">in</a>
+                        <a href="#" aria-label="Twitter">𝕏</a>
+                        <a href="#" aria-label="GitHub">GH</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials section">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-tag">Client Love</span>
+                <h2 class="section-title">What Clients <span class="gradient-text">Say</span></h2>
+                <p class="section-subtitle">Don't just take our word for it — hear from our valued clients.</p>
+            </div>
+            <div class="testimonials-slider animate-on-scroll">
+                <div class="testimonial-track" id="testimonial-track">
+                    <div class="testimonial-card glass-card">
+                        <div class="testimonial-stars">★★★★★</div>
+                        <p>"Stackly Info Tech transformed our entire digital infrastructure. Their team delivered a
+                            flawless e-commerce platform that increased our revenue by 200%. Absolutely exceptional
+                            work!"</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar" style="background: linear-gradient(135deg, #667eea, #764ba2);">RK
+                            </div>
+                            <div>
+                                <strong>Rajesh Kumar</strong>
+                                <span>CEO, ShopNow</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card glass-card">
+                        <div class="testimonial-stars">★★★★★</div>
+                        <p>"Their AI/ML team built a predictive model that revolutionized our supply chain. The accuracy
+                            and performance exceeded all our expectations. A truly world-class technology partner."</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar" style="background: linear-gradient(135deg, #f093fb, #f5576c);">SM
+                            </div>
+                            <div>
+                                <strong>Sarah Mitchell</strong>
+                                <span>VP Engineering, LogiCorp</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card glass-card">
+                        <div class="testimonial-stars">★★★★★</div>
+                        <p>"The mobile app they created for our healthcare startup is beautiful and performant. Patient
+                            engagement went up 150% within the first month. I couldn't recommend them more highly."</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar" style="background: linear-gradient(135deg, #4facfe, #00f2fe);">AD
+                            </div>
+                            <div>
+                                <strong>Dr. Amit Deshmukh</strong>
+                                <span>Founder, MedConnect</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-controls">
+                    <button class="test-btn" id="test-prev" aria-label="Previous testimonial">←</button>
+                    <div class="testimonial-dots" id="testimonial-dots"></div>
+                    <button class="test-btn" id="test-next" aria-label="Next testimonial">→</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content animate-on-scroll">
+                <h2>Ready to Transform Your Business?</h2>
+                <p>Let's build something extraordinary together. Start your digital transformation journey with Stackly
+                    Info Tech today.</p>
+                <div class="cta-actions">
+                    <a href="#contact" class="btn btn-primary btn-lg">
+                        <span>Start a Project</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M5 12h14M12 5l7 7-7 7" />
+                        </svg>
+                    </a>
+                    <a href="#services" class="btn btn-outline btn-lg">View Services</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-tag">Get In Touch</span>
+                <h2 class="section-title">Contact <span class="gradient-text">Us</span></h2>
+                <p class="section-subtitle">Have a project in mind? Let's discuss how we can help you succeed.</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info animate-on-scroll">
+                    <div class="contact-item glass-card">
+                        <div class="contact-icon">📍</div>
+                        <div>
+                            <h4>Our Office</h4>
+                            <p>Tech Park, Hyderabad,<br>Telangana, India 500081</p>
+                        </div>
+                    </div>
+                    <div class="contact-item glass-card">
+                        <div class="contact-icon">📧</div>
+                        <div>
+                            <h4>Email Us</h4>
+                            <p>info@Stacklyinfotech.com<br>careers@Stacklyinfotech.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item glass-card">
+                        <div class="contact-icon">📞</div>
+                        <div>
+                            <h4>Call Us</h4>
+                            <p>+91 9876 543 210<br>+91 4040 567 890</p>
+                        </div>
+                    </div>
+                    <div class="contact-item glass-card">
+                        <div class="contact-icon">🕐</div>
+                        <div>
+                            <h4>Working Hours</h4>
+                            <p>Mon – Fri: 9:00 AM – 6:00 PM<br>Sat: 10:00 AM – 2:00 PM</p>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form glass-card animate-on-scroll" id="contact-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" name="name" placeholder="John Doe" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" placeholder="john@example.com" required>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone" placeholder="+91 98765 43210">
+                        </div>
+                        <div class="form-group">
+                            <label for="service">Service Needed</label>
+                            <select id="service" name="service">
+                                <option value="">Select a Service</option>
+                                <option value="uiux">UI/UX Design</option>
+                                <option value="fullstack">Full Stack Development</option>
+                                <option value="java">Java Development</option>
+                                <option value="python">Python Development</option>
+                                <option value="ai">AI & Machine Learning</option>
+                                <option value="cloud">Cloud & DevOps</option>
+                                <option value="mobile">Mobile App Development</option>
+                                <option value="security">Cybersecurity</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Your Message</label>
+                        <textarea id="message" name="message" rows="5" placeholder="Tell us about your project..."
+                            required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-lg btn-full">
+                        <span>Send Message</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z" />
+                        </svg>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="nav-logo">
+                        <div class="logo-icon"><span>S</span></div>
+                        <div class="logo-text">
+                            <span class="logo-name">Stackly</span>
+                            <span class="logo-sub">INFO TECH</span>
+                        </div>
+                    </a>
+                    <p>Empowering businesses with cutting-edge technology solutions. Your trusted partner for digital
+                        transformation.</p>
+                    <div class="footer-socials">
+                        <a href="#" aria-label="LinkedIn">in</a>
+                        <a href="#" aria-label="Twitter">𝕏</a>
+                        <a href="#" aria-label="GitHub">GH</a>
+                        <a href="#" aria-label="Instagram">IG</a>
+                        <a href="#" aria-label="YouTube">YT</a>
+                    </div>
+                </div>
+                <div class="footer-links-group">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#services">UI/UX Design</a></li>
+                        <li><a href="#services">Full Stack Development</a></li>
+                        <li><a href="#services">Java Development</a></li>
+                        <li><a href="#services">Python Development</a></li>
+                        <li><a href="#services">AI & Machine Learning</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links-group">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#team">Our Team</a></li>
+                        <li><a href="#projects">Projects</a></li>
+                        <li><a href="#testimonials">Testimonials</a></li>
+                        <li><a href="#">Careers</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links-group">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><a href="mailto:info@Stacklyinfotech.com">info@Stacklyinfotech.com</a></li>
+                        <li><a href="tel:+919876543210">+91 9876 543 210</a></li>
+                        <li><a href="#">Hyderabad, India</a></li>
+                        <li><a href="#contact">Get a Quote</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Stackly Info Tech. All rights reserved.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Cookie Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
